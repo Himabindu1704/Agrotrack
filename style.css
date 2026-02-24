@@ -1,0 +1,36 @@
+/* Custom styles for AgroFarm */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-section {
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-section h1 {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.btn:hover {
+  filter: brightness(85%);
+  transition: filter 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 0 15px rgba(0, 128, 0, 0.5);
+  transition: box-shadow 0.3s ease;
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: bold;
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    height: 40vh;
+  }
+}

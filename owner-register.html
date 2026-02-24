@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgroFarm - Owner Registration</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" data-translate="nav_brand">AgroFarm</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html" data-translate="nav_home">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="owner-register.html" data-translate="nav_register_owner">Register as Owner</a></li>
+          <li class="nav-item"><a class="nav-link" href="farmer-login.html" data-translate="nav_farmer_login">Farmer Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="farmer-dashboard.html" data-translate="nav_view_tools">View Tools/Vehicles/Labour</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html" data-translate="nav_book_now">Book Now</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-translate="nav_contact">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center">
+          <select id="languageSelect" class="form-select form-select-sm" aria-label="Language select">
+            <option value="en" selected>English</option>
+            <option value="te">తెలుగు</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h2 class="mb-4" data-translate="register_heading">Register Your Item</h2>
+    <form id="ownerForm" class="row g-3">
+      <div class="col-md-6">
+        <label for="ownerName" class="form-label" data-translate="label_owner_name">Owner Name</label>
+        <input type="text" class="form-control" id="ownerName" required>
+      </div>
+      <div class="col-md-6">
+        <label for="mobile" class="form-label" data-translate="label_mobile">Mobile</label>
+        <input type="tel" class="form-control" id="mobile" required>
+      </div>
+      <div class="col-md-6">
+        <label for="category" class="form-label" data-translate="label_category">Category</label>
+        <select class="form-select" id="category" required>
+          <option value="" data-translate="select_option">Choose...</option>
+          <option value="vehicle" data-translate="option_vehicle">Vehicle</option>
+          <option value="tool" data-translate="option_tool">Tool</option>
+          <option value="labour" data-translate="option_labour">Labour</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label for="itemName" class="form-label" data-translate="label_item_name">Item Name</label>
+        <input type="text" class="form-control" id="itemName" required>
+      </div>
+      <div class="col-md-6">
+        <label for="price" class="form-label" data-translate="label_price">Price per day/hour</label>
+        <input type="number" class="form-control" id="price" required>
+      </div>
+      <div class="col-md-6">
+        <label for="availability" class="form-label" data-translate="label_availability">Availability</label>
+        <select class="form-select" id="availability" required>
+          <option value="" data-translate="select_option">Choose...</option>
+          <option value="yes" data-translate="option_yes">Yes</option>
+          <option value="no" data-translate="option_no">No</option>
+        </select>
+      </div>
+      <div class="col-12">
+        <button type="submit" class="btn btn-success" data-translate="btn_submit">Submit</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
